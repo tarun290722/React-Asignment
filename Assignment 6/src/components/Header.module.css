@@ -1,0 +1,6 @@
+.conatiner {
+    display: flex;
+    justify-content: space-around;
+    align-self: flex-start;
+    width: 100%;
+}
